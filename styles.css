@@ -42,7 +42,7 @@ a:focus-visible {
 
 .site-header {
   width: min(1280px, calc(100% - 96px));
-  min-height: 82px;
+  min-height: 72px;
   margin-inline: auto;
   display: flex;
   align-items: center;
@@ -88,24 +88,22 @@ a:focus-visible {
 }
 
 .nav-contact span,
-.social-links span,
 .text-link span {
   margin-left: 5px;
   color: var(--accent);
 }
 
 .hero {
-  min-height: 680px;
-  padding-block: 74px 76px;
+  padding-block: 32px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(330px, 0.78fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, min(380px, 40vw));
   align-items: center;
   column-gap: clamp(48px, 8vw, 116px);
   position: relative;
 }
 
 .hero-copy {
-  padding-block: 20px;
+  padding-block: 0;
 }
 
 .eyebrow {
@@ -139,20 +137,12 @@ figure {
 }
 
 h1 {
-  max-width: 620px;
-  margin-bottom: 27px;
+  max-width: 800px;
+  margin-bottom: 16px;
   font-size: clamp(52px, 6.4vw, 84px);
   font-weight: 500;
   letter-spacing: -0.075em;
   line-height: 0.99;
-}
-
-.hero-summary {
-  max-width: 480px;
-  margin-bottom: 27px;
-  color: #5f5e58;
-  font-size: 17px;
-  line-height: 1.75;
 }
 
 .text-link {
@@ -165,14 +155,35 @@ h1 {
 
 .social-links {
   display: flex;
+  align-items: center;
   gap: 24px;
-  margin-top: 57px;
+  margin-top: 20px;
   color: #595852;
+}
+
+.social-links a {
+  display: inline-flex;
+  height: 32px;
+  align-items: center;
+  gap: 8px;
   font-size: 12px;
 }
 
+.social-links a span {
+  color: inherit;
+}
+
+.social-links svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
 .hero-image {
+  max-width: 220px;
   margin: 0;
+  justify-self: start;
 }
 
 .hero-image img {
@@ -184,50 +195,11 @@ h1 {
   background: #e7e2d9;
 }
 
-.scroll-cue {
-  position: absolute;
-  bottom: 26px;
-  left: 0;
-  color: var(--accent);
-  font-size: 20px;
-}
-
-.principle {
-  background: #eeede7;
-}
-
-.principle-inner {
-  padding-block: 78px 84px;
-}
-
-.principle-statement {
-  max-width: 850px;
-  margin: 23px 0 15px;
-  font-size: clamp(36px, 5vw, 62px);
-  font-weight: 500;
-  letter-spacing: -0.06em;
-  line-height: 1.13;
-}
-
-.principle-statement em {
-  color: var(--accent);
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 400;
-}
-
-.principle-note {
-  max-width: 550px;
-  margin-bottom: 0;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.75;
-}
-
 .content-section {
   display: grid;
   grid-template-columns: minmax(180px, 0.66fr) minmax(0, 1.5fr);
   gap: 48px;
-  padding-block: 108px;
+  padding-block: 56px;
   border-bottom: 1px solid var(--line);
   scroll-margin-top: 32px;
 }
@@ -340,7 +312,7 @@ h1 {
 }
 
 .contact-inner {
-  padding-block: 91px 101px;
+  padding-block: 48px 56px;
 }
 
 .contact-inner .eyebrow {
@@ -363,7 +335,7 @@ h1 {
 }
 
 .site-footer {
-  min-height: 88px;
+  min-height: 72px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -381,12 +353,6 @@ h1 {
   margin: 0;
   color: var(--muted);
   font-size: 11px;
-}
-
-@media (min-width: 1440px) {
-  .hero {
-    min-height: 740px;
-  }
 }
 
 @media (max-width: 760px) {
@@ -415,9 +381,9 @@ h1 {
 
   .hero {
     min-height: auto;
-    padding-block: 54px 60px;
+    padding-block: 28px 32px;
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 22px;
   }
 
   .hero-copy {
@@ -426,16 +392,12 @@ h1 {
 
   h1 {
     max-width: 550px;
-    margin-top: 25px;
+    margin-top: 18px;
     font-size: clamp(53px, 12vw, 78px);
   }
 
-  .hero-summary {
-    font-size: 16px;
-  }
-
   .social-links {
-    margin-top: 35px;
+    margin-top: 20px;
   }
 
   .hero-image {
@@ -448,18 +410,6 @@ h1 {
     object-position: center 36%;
   }
 
-  .scroll-cue {
-    display: none;
-  }
-
-  .principle-inner {
-    padding-block: 58px 63px;
-  }
-
-  .principle-statement {
-    font-size: clamp(38px, 9vw, 55px);
-  }
-
   .content-section,
   .content-grid {
     grid-template-columns: 1fr;
@@ -467,7 +417,7 @@ h1 {
   }
 
   .content-section {
-    padding-block: 70px;
+    padding-block: 40px;
   }
 
   .content-grid {
@@ -475,7 +425,7 @@ h1 {
   }
 
   .research-section {
-    padding-block: 70px;
+    padding-block: 40px;
   }
 
   .section-body h2 {
@@ -483,7 +433,7 @@ h1 {
   }
 
   .contact-inner {
-    padding-block: 70px 78px;
+    padding-block: 44px 48px;
   }
 
   .contact-email {
@@ -501,9 +451,9 @@ h1 {
   }
 
   .site-footer {
-    min-height: 100px;
+    min-height: 88px;
     flex-wrap: wrap;
-    padding-block: 18px;
+    padding-block: 14px;
   }
 
   .site-footer p {
