@@ -80,14 +80,6 @@ a:focus-visible {
   color: var(--accent);
 }
 
-.nav-contact {
-  padding: 11px 15px;
-  border: 1px solid var(--line);
-  border-radius: 2px;
-  color: var(--ink);
-}
-
-.nav-contact span,
 .text-link span {
   margin-left: 5px;
   color: var(--accent);
@@ -139,7 +131,7 @@ figure {
 h1 {
   max-width: 800px;
   margin-bottom: 16px;
-  font-size: clamp(52px, 6.4vw, 84px);
+  font-size: clamp(42px, 4.8vw, 64px);
   font-weight: 500;
   letter-spacing: -0.075em;
   line-height: 0.99;
@@ -225,7 +217,7 @@ h1 {
   max-width: 650px;
   margin-bottom: 17px;
   color: #64635d;
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.85;
 }
 
@@ -274,7 +266,7 @@ h1 {
 
 .paper-title {
   max-width: 570px;
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 500;
   letter-spacing: -0.035em;
   line-height: 1.35;
@@ -375,10 +367,6 @@ h1 {
     display: none;
   }
 
-  .nav-contact {
-    padding: 9px 11px;
-  }
-
   .hero {
     min-height: auto;
     padding-block: 28px 32px;
@@ -393,7 +381,7 @@ h1 {
   h1 {
     max-width: 550px;
     margin-top: 18px;
-    font-size: clamp(53px, 12vw, 78px);
+    font-size: clamp(36px, 10vw, 50px);
   }
 
   .social-links {
